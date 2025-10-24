@@ -1,4 +1,4 @@
-# bash_agent_assistant
+# Bash Agent Assistant
 
 **Bash LLM assistant agent** inspired by NVIDIA's "Bash computer-use agent" concept — but with a twist: this implementation runs fully **locally** through **Ollama**, with no cloud APIs involved.
 
