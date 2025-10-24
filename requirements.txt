@@ -1,0 +1,8 @@
+# OpenAI Python SDK (works with Ollama's OpenAI-compatible /v1)
+openai==2.6.0  # Oct 20, 2025
+
+# Optional: LangGraph agent runtime (v1 line)
+langgraph==1.0.1
+
+# Optional: LangChain ↔ OpenAI bridge compatible with openai 2.x
+langchain-openai==1.0.1
